@@ -348,3 +348,28 @@ I wrote a procedural quick start guide that helps Ensign College IT students bui
 
 This folder contains the full guide as a PDF, with an architecture diagram, a five-step flow diagram, and a summary of what the guide covers.
 
+
+# Small Business Records Backup and Security Training
+
+## Technologies
+
+- CamScanner
+- Email-based cloud backup
+- Two-factor authentication
+
+### Skills Demonstrated
+
+- End-user training
+- Data backup and verification
+- Security awareness
+- Project planning
+
+### What This Project Covers
+
+A service learning project designed to help small business owners in Baybridge, Yenagoa, protect paper records by scanning them, backing them up and checking that the copies open.
+
+**Project Evidence**
+
+[View the project page](https://github.com/Chinenye-ugwu/it-portfolio/tree/main/baybridge-backup-training)
+
+* * *
