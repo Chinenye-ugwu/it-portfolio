@@ -61,7 +61,7 @@ This section documents my progress throughout the IT497 Capstone course.
 
 Bachelor of Science in Information Technology – System Administration
 
-**Expected Graduation:** 2028
+**Expected Graduation:** July 2027.
 
 ---
 
